@@ -196,26 +196,9 @@ export default function Home() {
               </div>
               <div className="mt-2 flex items-center gap-2">
                 <PenLine className="write-pen size-4 shrink-0" />
-                <span className="text-base font-bold tracking-tight">Sometimes, I write</span>
+                <span className="text-base font-bold tracking-tight">Sometimes I write</span>
                 <ArrowUpRight className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-foreground" />
               </div>
-              <svg
-                className="text-foreground mt-1"
-                width="340"
-                height="6"
-                viewBox="0 0 340 6"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  className="write-line"
-                  d="M2 4.5C90 1 210 5.5 338 2"
-                  pathLength="100"
-                  stroke="currentColor"
-                  strokeWidth="2.5"
-                  strokeLinecap="round"
-                />
-              </svg>
               <p className="mt-2 max-w-md text-xs leading-relaxed text-muted-foreground">
                 Posts on whatever I&apos;m into at the moment: engineering, security, tools, or
                 ideas I want to get out of my head.
