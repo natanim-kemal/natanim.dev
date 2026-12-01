@@ -194,33 +194,10 @@ export default function Home() {
               <div className="font-mono text-[10px] tracking-widest text-muted-foreground uppercase">
                 Blog
               </div>
-              <div className="mt-2 flex items-start gap-2">
-                <div className="w-fit max-w-full">
-                  <div className="flex items-center gap-2">
-                    <PenLine className="write-pen size-4 shrink-0" />
-                    <span className="text-base font-bold tracking-tight">Sometimes I write</span>
-                  </div>
-                  <div className="relative mt-1 h-1.5">
-                    <svg
-                      className="text-foreground absolute inset-0 h-full w-full"
-                      viewBox="0 0 340 6"
-                      preserveAspectRatio="none"
-                      fill="none"
-                      aria-hidden="true"
-                    >
-                      <path
-                        className="write-line"
-                        d="M2 4.5C90 1 210 5.5 338 2"
-                        pathLength="100"
-                        stroke="currentColor"
-                        strokeWidth="2.5"
-                        strokeLinecap="round"
-                        vectorEffect="non-scaling-stroke"
-                      />
-                    </svg>
-                  </div>
-                </div>
-                <ArrowUpRight className="mt-1 size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-foreground" />
+              <div className="mt-2 flex items-center gap-2">
+                <PenLine className="write-pen size-4 shrink-0" />
+                <span className="text-base font-bold tracking-tight">Sometimes I write</span>
+                <ArrowUpRight className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-foreground" />
               </div>
               <p className="mt-2 max-w-md text-xs leading-relaxed text-muted-foreground">
                 Posts on whatever I&apos;m into at the moment: engineering, security, tools, or
