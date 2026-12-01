@@ -130,9 +130,6 @@
   transform: none;
 }
 
-/* blog invite: pen scribbles while the underline draws itself, then restarts.
-   4.65s cycle = 1.21s draw (unchanged speed) + 3s hold + 0.45s fade-out;
-   pen wiggles on the same absolute schedule as before, then rests */
 @keyframes pen-write {
   0%,
   47%,
@@ -150,39 +147,13 @@
   }
 }
 
-@keyframes write-line {
-  0% {
-    stroke-dashoffset: 100;
-    opacity: 1;
-  }
-  26%,
-  90% {
-    stroke-dashoffset: 0;
-    opacity: 1;
-  }
-  100% {
-    stroke-dashoffset: 0;
-    opacity: 0;
-  }
-}
-
 .write-pen {
   animation: pen-write 4.65s ease-in-out infinite;
 }
 
-.write-line {
-  stroke-dasharray: 100;
-  animation: write-line 4.65s ease-in-out infinite;
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .write-pen,
-  .write-line {
+  .write-pen {
     animation: none;
-  }
-
-  .write-line {
-    stroke-dashoffset: 0;
   }
 
   [data-reveal] {
