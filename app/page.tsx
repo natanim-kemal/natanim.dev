@@ -196,7 +196,7 @@ export default function Home() {
               </div>
               <div className="mt-2 flex items-center gap-2">
                 <PenLine className="write-pen size-4 shrink-0" />
-                <span className="text-base font-bold tracking-tight">Things that didn't fit in a commit message</span>
+                <span className="text-base font-bold tracking-tight">Sometimes, I write</span>
                 <ArrowUpRight className="size-4 shrink-0 text-muted-foreground transition-colors group-hover:text-foreground" />
               </div>
               <svg
