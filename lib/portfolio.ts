@@ -221,6 +221,7 @@ export const projects: Project[] = [
       'A testnet market-making bot that hunts spreads above the live fee bar across every USDT pair, runs one position at a time, and pushes every fill, skip, and milestone to Telegram.',
     tags: ['Python', 'Telegram', 'WebSocket', 'CLI'],
     image: '/projects/polyester-bot.webp',
+    href: 'https://www.npmjs.com/package/polyester-bot',
     source: 'https://github.com/natanim-kemal/polyester-bot',
   },
   {
